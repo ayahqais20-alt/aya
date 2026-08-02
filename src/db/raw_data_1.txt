@@ -1,0 +1,71 @@
+Client Name	Product Name	Sales QTY	RTN QTY	QTY
+اسواق - ركن الفلل البعيثة	Sunquick CSD Mix Berry 250ml 1 * 24	15	0	15
+اسواق - ركن الفلل البعيثة	Sunquick CSD Orange 250ml 1 * 24	12	0	12
+اسواق - ركن الفلل البعيثة	Sunquick Orange 1 Liter 1*12	8	0	8
+اسواق - ركن الفلل البعيثة	Sunquick Red Fruit 1 Liter 1*12	6	0	6
+اسواق ابو عمر -الاثوريين	Nadir Concentrated Orange 690 ml 1*6	5	0	5
+اسواق ابو عمر -الاثوريين	Nadir Concentrated Pomegranate 690 ml 1*6	4	0	4
+اسواق ابو عمر -الاثوريين	Nadir Concentrated Raisins 690 ml 1*6	3	0	3
+اسواق ابو عمر -الاثوريين	Sunquick Mix fruit TP 200 ml 1* 36	25	0	25
+اسواق ابو عمر -الاثوريين	Sunquick Orange TP 200 ml 1* 36	45	0	45
+اسواق ابو عمر -الاثوريين	Sunquick Peach TP 200 ml 1* 36	15	0	15
+اسواق ابو عمر -الاثوريين	Sunquick Red Fruit TP 200 ml 1* 36	18	0	18
+اسواق العائلة- النهروان	Sunquick Kocktil 840 ml 1*6	12	0	12
+اسواق العائلة- النهروان	Sunquick Orange 840 ml 1*6	18	0	18
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Kocktil 840 ml 1*6	8	0	8
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Mix fruit TP 200 ml 1* 36	35	0	35
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Orange 1 Liter 1*12	12	0	12
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Orange 840 ml 1*6	15	0	15
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Orange TP 200 ml 1* 36	85	0	85
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Peach TP 200 ml 1* 36	20	0	20
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Pineapple TP 200 ml 1* 36	15	0	15
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Red Fruit 1 Liter 1*12	10	0	10
+اسواق المندلاوي 3 شارع فلسطين	Sunquick Red Fruit TP 200 ml 1* 36	30	0	30
+اسواق اليقين_ الامين	Sunquick Orange TP 200 ml 1* 36	60	0	60
+اسواق اليقين_ الامين	Sunquick Pineapple TP 200 ml 1* 36	12	0	12
+اسواق اليقين_ الامين	Sunquick Red Fruit TP 200 ml 1* 36	24	0	24
+اسواق سيد صفاء -الاعلام	Sunquick Mix fruit TP 200 ml 1* 36	15	0	15
+اسواق سيد صفاء -الاعلام	Sunquick Orange TP 200 ml 1* 36	30	0	30
+اسواق سيد صفاء -الاعلام	Sunquick Peach TP 200 ml 1* 36	12	0	12
+اسواق سيد صفاء -الاعلام	Sunquick Pineapple TP 200 ml 1* 36	8	0	8
+اسواق سيد صفاء -الاعلام	Sunquick Red Fruit TP 200 ml 1* 36	14	0	14
+اسواق فاروق - الراشدية	Nadir Glass Bottle Juice Apricot 250ml	24	0	24
+اسواق فاروق - الراشدية	Nadir Glass Bottle Juice Orange & Carrot 250ml	36	0	36
+اسواق فاروق - الراشدية	Nadir Glass Bottle Juice Orange 250ml	48	0	48
+اسواق فاروق - الراشدية	Nadir Glass Bottle Juice Pomegranate 250ml	24	0	24
+اسواق فاروق - الراشدية	Nadir Milk Banana Flavored 125ml 1 * 24	15	-1	14
+اسواق فاروق - الراشدية	Nadir Milk Chocolate Flavored 125ml 1 * 24	30	-3	27
+اسواق فاروق - الراشدية	Nadir Milk Normal Flavored 125ml 1 * 24	12	-1	11
+اسواق فاروق - الراشدية	Nadir Milk Strawberry Flavored 125ml 1 * 24	18	-1	17
+اسواق فاروق - الراشدية	Sunquick Orange TP 200 ml 1* 36	50	0	50
+اسواق نوفل -المحمودية	Sunquick CSD Mix Berry 250ml 1 * 24	24	0	24
+اسواق نوفل -المحمودية	Sunquick CSD Orange 250ml 1 * 24	24	0	24
+اسواق نوفل -المحمودية	Sunquick Kocktail 1 Liter 1*12	10	0	10
+اسواق نوفل -المحمودية	Sunquick Orange 1 Liter 1*12	30	0	30
+اسواق نوفل -المحمودية	Sunquick Orange 840 ml 1*6	18	0	18
+اسواق نوفل -المحمودية	Sunquick Orange TP 200 ml 1* 36	120	0	120
+اسواق نوفل -المحمودية	Sunquick Peach 1 Liter 1*12	12	0	12
+اسواق نوفل -المحمودية	Sunquick Red Fruit 1 Liter 1*12	12	0	12
+اسواق ياسين - الكوت	Sunquick Orange 1 Liter 1*12	15	0	15
+اسواق ياسين - الكوت	Sunquick Orange 840 ml 1*6	12	0	12
+اسواق ياسين - الكوت	Sunquick Orange TP 200 ml 1* 36	60	0	60
+اسواق الفلوجة	Sunquick Orange 1 Liter 1*12	24	0	24
+اسواق الفلوجة	Sunquick Orange 840 ml 1*6	18	0	18
+اسواق الفلوجة	Sunquick Orange TP 200 ml 1* 36	100	0	100
+اسواق الهدى - الرمادي	Sunquick Orange 1 Liter 1*12	18	0	18
+اسواق الهدى - الرمادي	Sunquick Orange 840 ml 1*6	15	0	15
+اسواق الهدى - الرمادي	Sunquick Orange TP 200 ml 1* 36	80	0	80
+Toters App - Baghdad	Sunquick CSD Mix Berry 250ml 1 * 24	120	0	120
+Toters App - Baghdad	Sunquick CSD Orange 250ml 1 * 24	150	0	150
+Toters App - Baghdad	My Mix Ice Coffee Caramel 180 ml	80	0	80
+Toters App - Baghdad	Bonny Iced Coffee Cappuccino 250ml*24	60	0	60
+شركة بطل التوصيل للتوصيل السريع  ( تطبيق طلبات	Sunquick CSD Mix Berry 250ml 1 * 24	200	0	200
+شركة بطل التوصيل للتوصيل السريع  ( تطبيق طلبات	Sunquick CSD Orange 250ml 1 * 24	250	0	250
+Carrefour Hypermarket - Al Jadriya	Sunquick Orange 1 Liter 1*12	45	0	45
+Carrefour Hypermarket - Al Jadriya	Sunquick Red Fruit 1 Liter 1*12	30	0	30
+Carrefour Hypermarket - Mall of Baghdad	Sunquick Orange 1 Liter 1*12	60	0	60
+Carrefour Hypermarket - Mall of Baghdad	Sunquick Red Fruit 1 Liter 1*12	40	0	40
+hyper_sale_baghdad (تطبيق هايبر سيل)	Sunquick CSD Mix Berry 250ml 1 * 24	45	0	45
+اسواق النهرين - زيونة	Sunquick Orange 1 Liter 1*12	15	0	15
+اسواق النهرين - زيونة	Ishtar Rice 25 kg	5	0	5
+اسواق النهرين - زيونة	LODY UNDERPAD 60*90CM (30*6)	10	0	10

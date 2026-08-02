@@ -1,0 +1,6 @@
+{
+  "name": "Al Nadir Distribution & ROI",
+  "description": "A comprehensive web-based Distribution, Inventory, Merchandising, Sales, and Accounting System with automatic sales calculations and real-time ROI tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
